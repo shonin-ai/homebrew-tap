@@ -1,13 +1,13 @@
 cask "shonin" do
-  version "202611101701-57e0e35"
+  version "202612160810-9dd7e2a"
 
   on_arm do
-    sha256 "f8cda7d181184292fd11ef060b82f5c604f0fd09d440037d70cd961b6458c244"
+    sha256 "ea4dbb8f2e0e7ded16da411f065d710bde88decf18c720dc89191baa493a42e7"
 
     url "https://shonin.ai/download/#{version}/shonin-darwin-arm64"
   end
   on_intel do
-    sha256 "647496c98bb62bdc546e14198c7122b51a82b9186fa467316f2d62194e52a889"
+    sha256 "3817dbba467c44565dd0c521a7258facb8607a2c520dbce8968a14bd30930d66"
 
     url "https://shonin.ai/download/#{version}/shonin-darwin-amd64"
   end
